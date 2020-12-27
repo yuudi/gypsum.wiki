@@ -31,10 +31,10 @@ gypsum 的模板语法使用 [pongo2](https://github.com/flosch/pongo2)，语法
 
 ---
 
-如果不希望模板的结果触发 CQ码，请使用 `escCQ` 过滤器。（大部分时候，你都应该这么做）
+如果不希望模板的结果触发 CQ码，请使用 `escq` 过滤器。（大部分时候，你都应该这么做）
 
 ```jinja2
-你好，{{ event.sender.nickname | escCQ }}
+你好，{{ event.sender.nickname | escq }}
 ```
 
 这样一来，就算别人的昵称中包含了 CQ码，你也能安全地发送消息。
